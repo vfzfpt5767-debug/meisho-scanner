@@ -2,7 +2,7 @@
  "6111|特別利益（投資有価証券売却益）の計上及び業績予想の修正に関するお知らせ": {
   "status": "unreachable",
   "ir_page": "https://www.asahiseiki-mfg.co.jp/",
-  "checked": "2026-11-30T09:41",
+  "checked": "2026-11-30T11:41",
   "for_title": "特別利益（投資有価証券売却益）の計上及び業績予想の修正に関するお知らせ"
  },
  "7723|自己株式の取得および自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ": {
@@ -35,7 +35,40 @@
     "date": "2026-10-21"
    }
   ],
-  "checked": "2026-11-30T09:41",
+  "checked": "2026-11-30T11:41",
   "for_title": "自己株式の取得および自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ"
+ },
+ "7630|KJ011株式会社による当社株券に対する公開買付けの開始予定に関する賛同の意見表明及び応募推奨のお知らせ": {
+  "status": "not_found",
+  "ir_page": "https://www.ichibanya.co.jp/",
+  "recent": [
+   {
+    "text": "2026年11月27日 商品情報 冬野菜が楽しめるカレーが、今年も登場！ ココイチ、「かぼちゃと冬野菜スープカレー」「か",
+    "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/29c20812673cf48e9f150f7b8fa36886ff307b3d.pdf",
+    "date": "2026-11-27"
+   },
+   {
+    "text": "2026年11月26日 商品情報 ココイチに熱々の焼きカレーが新登場！「えびとあさりのシーフード焼きカレー」「たっぷりチ",
+    "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/b15728aa2655166ec1f56dc16045393955f95a29.pdf",
+    "date": "2026-11-26"
+   },
+   {
+    "text": "2026年11月24日 商品情報 くちどけ小路サクまろとココイチが初コラボ！ 「くちどけ小路サクまろ CoCo壱番屋監修",
+    "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/7ad10d8ed4ddc93c06d99d24ba17ceac5c8ada9c.pdf",
+    "date": "2026-11-24"
+   },
+   {
+    "text": "2026年11月20日 商品情報 今年はプレミアム福袋が新登場！「ココイチ福袋2027」を12月25日より店頭にて数量限",
+    "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/9c489736c2a872bdc370b9455be85a0e81d83f0e.pdf",
+    "date": "2026-11-20"
+   },
+   {
+    "text": "2026年11月17日 商品情報 映画『VIVANT』公開記念！ TBS系日曜劇場『VIVANT』×ココイチ 「トムヤム",
+    "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/ca455c34a9fb4988b14174d6f132f3928e162073.pdf",
+    "date": "2026-11-17"
+   }
+  ],
+  "checked": "2026-11-30T11:41",
+  "for_title": "KJ011株式会社による当社株券に対する公開買付けの開始予定に関する賛同の意見表明及び応募推奨のお知らせ"
  }
 }

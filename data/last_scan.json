@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-30T18:41:03.891473+09:00",
+"generated_at": "2026-11-30T20:41:07.417131+09:00",
 "base_day": "2026-11-30",
 "deadline": "2026-12-01T07:59:00+09:00",
 "price_source": "名証 日報",
@@ -108,6 +108,74 @@
 "nse_quote": 4354.0,
 "shares": 600,
 "cost": 2612400.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "7630",
+"name": "壱番屋",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "S",
+"score": 15,
+"items": [
+{
+"time": "19:15",
+"date": "11/30",
+"title": "KJ011株式会社による当社株券に対する公開買付けの開始予定に関する賛同の意見表明及び応募推奨のお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130589177.pdf",
+"tags": [
+{
+"cat": "S",
+"label": "TOB対象（意見表明）",
+"score": 100,
+"reason": "他社によるTOB（公開買付け）の対象。TOB価格を tob_prices.csv に入力すると差額を計算します。TOBはまだ開始前（予定）"
+}
+]
+},
+{
+"time": "19:15",
+"date": "11/30",
+"title": "2027年２月期の期末配当予想の修正（無配）及び株主優待制度の廃止に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130589178.pdf",
+"tags": [
+{
+"cat": "BAD",
+"label": "減配・無配",
+"score": -50,
+"reason": "配当の減額・見送り"
+},
+{
+"cat": "BAD",
+"label": "優待廃止",
+"score": -40,
+"reason": "株主優待の廃止"
+}
+]
+},
+{
+"time": "19:15",
+"date": "11/30",
+"title": "KJ011株式会社による株式会社壱番屋（証券コード：7630）に対する 公開買付けの開始予定に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130589179.pdf",
+"tags": [
+{
+"cat": "S",
+"label": "TOB対象",
+"score": 100,
+"reason": "他社によるTOB（公開買付け）の対象。TOB価格を tob_prices.csv に入力すると差額を計算します。TOBはまだ開始前（予定）"
+}
+]
+}
+],
+"price": 1206.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 1206.0,
+"shares": 2400,
+"cost": 2894400.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": true
@@ -518,6 +586,36 @@
 }
 ],
 "tob_rows": [
+{
+"code": "7630",
+"name": "壱番屋",
+"single": false,
+"first_date": "2026-11-30",
+"status": "進行中",
+"events": [
+{
+"id": "1298748",
+"date": "2026-11-30",
+"time": "19:15",
+"title": "KJ011株式会社による当社株券に対する公開買付けの開始予定に関する賛同の意見表明及び応募推奨のお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130589177.pdf",
+"label": "TOB対象（意見表明）"
+},
+{
+"id": "1298750",
+"date": "2026-11-30",
+"time": "19:15",
+"title": "KJ011株式会社による株式会社壱番屋（証券コード：7630）に対する 公開買付けの開始予定に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130589179.pdf",
+"label": "TOB対象"
+}
+],
+"price": 1206.0,
+"price_note": "名証",
+"tob_price": null,
+"gap_pct": null,
+"sell_signal": false
+},
 {
 "code": "1438",
 "name": "岐阜造園",
