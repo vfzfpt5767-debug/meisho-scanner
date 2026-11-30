@@ -1,9 +1,135 @@
 {
 "date": "2026-11-30",
-"fetched_at": "2026-11-30T16:11:15.421473+09:00",
+"fetched_at": "2026-11-30T17:11:05.367328+09:00",
 "complete": false,
-"total_all_markets": 159,
+"total_all_markets": 257,
 "items": [
+{
+"Tdnet": {
+"id": "1298721",
+"pubdate": "2026-11-30 17:00:00",
+"company_code": "77230",
+"company_name": "愛知時",
+"title": "自己株式の取得および自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588990.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298676",
+"pubdate": "2026-11-30 16:30:00",
+"company_code": "29720",
+"company_name": "Ｒ－サンケイＲＥ",
+"title": "株式会社シティインデックスフィフスによるサンケイリアルエステート投資法人（証券コード：2972）投資口に対する公開買付けの買付条件等の変更",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588594.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298677",
+"pubdate": "2026-11-30 16:30:00",
+"company_code": "29720",
+"company_name": "Ｒ－サンケイＲＥ",
+"title": "（変更）「シティインデックスフィフスによるサンケイリアルエステート投資法人（2972）投資口に対する公開買付に関する賛同及び応募中立の意見表明」の一部変更",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588595.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298684",
+"pubdate": "2026-11-30 16:30:00",
+"company_code": "61110",
+"company_name": "旭精機",
+"title": "特別利益（投資有価証券売却益）の計上及び業績予想の修正に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261126586863.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298633",
+"pubdate": "2026-11-30 16:00:00",
+"company_code": "24320",
+"company_name": "ディーエヌエー",
+"title": "当社連結子会社（株式会社データホライゾン）に対する公開買付けに係る契約締結及び当社連結子会社の異動（予定）並びに吸収分割の実施方針に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588712.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298638",
+"pubdate": "2026-11-30 16:00:00",
+"company_code": "36280",
+"company_name": "Ｇ－データＨＲ",
+"title": "日本生命保険相互会社による株式会社データホライゾン(証券コード:3628)の株券等に対する公開買付けの開始に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588201.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298639",
+"pubdate": "2026-11-30 16:00:00",
+"company_code": "36280",
+"company_name": "Ｇ－データＨＲ",
+"title": "日本生命保険相互会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261127587955.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東",
+"update_history": null
+}
+},
 {
 "Tdnet": {
 "id": "1298532",

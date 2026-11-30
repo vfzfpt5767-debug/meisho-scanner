@@ -691,5 +691,35 @@
 "price": 3015.0,
 "result": 0.06467661691542292,
 "next_day": "2026-11-30"
+},
+{
+"base_day": "2026-11-30",
+"source": "rule_top",
+"code": "7723",
+"name": "愛知時計電機",
+"category": "A",
+"label": "自社株買い",
+"price": 2667.0,
+"result": null
+},
+{
+"base_day": "2026-11-30",
+"source": "rule_sa",
+"code": "7723",
+"name": "愛知時計電機",
+"category": "A",
+"label": "自社株買い",
+"price": 2667.0,
+"result": null
+},
+{
+"base_day": "2026-11-30",
+"source": "rule_sa",
+"code": "6111",
+"name": "旭精機工業",
+"category": "A",
+"label": "特別利益",
+"price": 1949.0,
+"result": null
 }
 ]

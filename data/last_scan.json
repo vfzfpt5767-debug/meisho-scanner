@@ -1,9 +1,83 @@
 {
-"generated_at": "2026-11-30T16:11:14.598761+09:00",
+"generated_at": "2026-11-30T17:11:04.312428+09:00",
 "base_day": "2026-11-30",
 "deadline": "2026-12-01T07:59:00+09:00",
-"price_source": "名証 相場表（速報）",
+"price_source": "名証 日報",
 "cards": [
+{
+"code": "7723",
+"name": "愛知時計電機",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "A",
+"score": 48,
+"items": [
+{
+"time": "17:00",
+"date": "11/30",
+"title": "自己株式の取得および自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130588990.pdf",
+"tags": [
+{
+"cat": "A",
+"label": "自社株買い",
+"score": 48,
+"reason": "自己株式取得の決定（規模＝発行済株式に対する%はPDFで確認）"
+}
+]
+}
+],
+"price": 2667.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 2667.0,
+"shares": 1100,
+"cost": 2933700.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "6111",
+"name": "旭精機工業",
+"single": true,
+"division": "メイン",
+"unit": 100,
+"category": "A",
+"score": 45,
+"items": [
+{
+"time": "16:30",
+"date": "11/30",
+"title": "特別利益（投資有価証券売却益）の計上及び業績予想の修正に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261126586863.pdf",
+"tags": [
+{
+"cat": "CHECK",
+"label": "業績予想の修正",
+"score": 40,
+"reason": "上方か下方かタイトルでは不明。PDFで確認"
+},
+{
+"cat": "A",
+"label": "特別利益",
+"score": 40,
+"reason": "特別利益の計上（一時的な利益）"
+}
+]
+}
+],
+"price": 1949.0,
+"price_note": "名証の終値",
+"nse_close": 1949.0,
+"nse_quote": null,
+"shares": 1500,
+"cost": 2923500.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": false
+},
 {
 "code": "9022",
 "name": "東海旅客鉄道",
