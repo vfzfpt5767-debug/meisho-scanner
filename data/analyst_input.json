@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T07:06:06.003645+09:00",
+ "generated_at": "2026-11-30T11:46:11.248057+09:00",
  "base_day": "2026-11-27",
  "deadline": "2026-11-30T07:59:00+09:00",
  "price_source": "名証 日報",
@@ -14,7 +14,7 @@
   "every_night": "毎晩300万円の枠いっぱいに必ず買う（現金のまま寝ない）。見送りは、どの候補にも悪材料が見つかったときだけ"
  },
  "candidates": [],
- "other_after_close_count": 9,
+ "other_after_close_count": 10,
  "earnings_only": [
   {
    "code": "7488",
@@ -41,7 +41,7 @@
    "ir_check": {
     "status": "unreachable",
     "ir_page": "https://www.yagami-inc.co.jp/index.html",
-    "checked": "2026-11-29T22:06",
+    "checked": "2026-11-30T02:46",
     "for_title": "(訂正・数値データ訂正)「2027年4月期 第2四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正について"
    }
   }
@@ -62,8 +62,8 @@
   "cash": 2557600.0,
   "total": 5316600.0,
   "profit": 2316600.0,
-  "term_left": 241000.0,
-  "term_open": true,
+  "term_left": 3000000.0,
+  "term_open": false,
   "single_bought": true,
   "holdings": [
    {
@@ -84,144 +84,6 @@
     "cautions": [],
     "sell_rule": "TOB価格2,770円との差が+0.4%（1%以内）→ 今夜売る",
     "material": "TOB（S）"
-   }
-  ]
- },
- "morning": {
-  "direction": "日経平均先物は前日の日経平均より+0.4% → 上昇して始まりそう",
-  "futures_gap_pct": 0.4409567929408498,
-  "indices": [
-   {
-    "symbol": "^GSPC",
-    "label": "S&P500",
-    "last": 7297.490234375,
-    "change_pct": 1.5970202713969872,
-    "date": "2026-11-27"
-   },
-   {
-    "symbol": "^IXIC",
-    "label": "ナスダック",
-    "last": 24129.5,
-    "change_pct": 2.305197198062592,
-    "date": "2026-11-27"
-   },
-   {
-    "symbol": "^SOX",
-    "label": "SOX指数（半導体）",
-    "last": 9186.7099609375,
-    "change_pct": 4.6935175361698445,
-    "date": "2026-11-27"
-   },
-   {
-    "symbol": "JPY=X",
-    "label": "ドル円",
-    "last": 159.5070037841797,
-    "change_pct": 0.14188629936466857,
-    "date": "2026-11-29"
-   },
-   {
-    "symbol": "NIY=F",
-    "label": "日経平均先物（CME・円建て）",
-    "last": 58970.0,
-    "change_pct": 2.8337256953526957,
-    "date": "2026-11-27"
-   },
-   {
-    "symbol": "^N225",
-    "label": "日経平均",
-    "last": 58711.109375,
-    "change_pct": 2.1077685577608696,
-    "date": "2026-11-27"
-   }
-  ],
-  "adr_top": [
-   {
-    "adr": "MHVYF",
-    "code": "7011",
-    "name": "三菱重工業",
-    "jp_price": 2743.0,
-    "implied": 2791.5673053825176,
-    "gap_pct": 1.7705907904672857,
-    "adr_change_pct": 6.196843951989517,
-    "traded": true,
-    "single": false
-   },
-   {
-    "adr": "TM",
-    "code": "7203",
-    "name": "トヨタ自動車",
-    "jp_price": 3384.0,
-    "implied": 3442.3175915546985,
-    "gap_pct": 1.7233330837676863,
-    "adr_change_pct": -0.3614619785740514,
-    "traded": true,
-    "single": false
-   },
-   {
-    "adr": "SMTOY",
-    "code": "5802",
-    "name": "住友電気工業",
-    "jp_price": 1368.0,
-    "implied": 1383.7924580804142,
-    "gap_pct": 1.1544194503226857,
-    "adr_change_pct": 7.828281307911333,
-    "traded": true,
-    "single": false
-   },
-   {
-    "adr": "NMR",
-    "code": "8604",
-    "name": "野村ホールディングス",
-    "jp_price": 1430.5,
-    "implied": 1445.7628942243368,
-    "gap_pct": 1.066962196737986,
-    "adr_change_pct": 2.146887821396315,
-    "traded": true,
-    "single": false
-   },
-   {
-    "adr": "DNZOY",
-    "code": "6902",
-    "name": "デンソー",
-    "jp_price": 1936.5,
-    "implied": 1956.6149231184145,
-    "gap_pct": 1.0387256967939296,
-    "adr_change_pct": -1.0569114831302406,
-    "traded": true,
-    "single": false
-   },
-   {
-    "adr": "MITSY",
-    "code": "8031",
-    "name": "三井物産",
-    "jp_price": 4688.0,
-    "implied": 4733.32612255437,
-    "gap_pct": 0.9668541500505556,
-    "adr_change_pct": 1.438104369910631,
-    "traded": true,
-    "single": false
-   },
-   {
-    "adr": "SMFG",
-    "code": "8316",
-    "name": "三井住友フィナンシャルグループ",
-    "jp_price": 3050.0,
-    "implied": 3077.6508007720827,
-    "gap_pct": 0.9065836318715714,
-    "adr_change_pct": 2.0362951809009155,
-    "traded": true,
-    "single": false
-   },
-   {
-    "adr": "NPSCY",
-    "code": "5401",
-    "name": "日本製鉄",
-    "jp_price": 685.0,
-    "implied": 690.5182222584364,
-    "gap_pct": 0.805579891742525,
-    "adr_change_pct": 0.9237866641528925,
-    "traded": true,
-    "single": false
    }
   ]
  },
@@ -277,29 +139,6 @@
    "price_now": 1848.0
   }
  ],
- "simulator": {
-  "nights_left": 1,
-  "start_assets": 5316600.0,
-  "target": 6750000,
-  "best": "aggressive",
-  "best_label": "毎晩1位候補に全額（要確認だけの夜も買う）",
-  "advice": "勝負モード：毎晩、大きく上がる可能性が一番高い候補に300万円の枠いっぱい（休む夜を作らない）。10位ラインの見込みに届く確率 0.4%・今の10位を超える確率 23.9%",
-  "mode": "top10",
-  "target_now": 5405800,
-  "target_now_date": "2026-11-12",
-  "probs": {
-   "毎晩1位候補に全額（要確認だけの夜も買う）": 0.4,
-   "毎晩上位2銘柄に半分ずつ": 0.21,
-   "S・A・ストップ高張り付きがある夜だけ1位に全額、ない夜は休む": 0.54,
-   "S・A・張り付きがある夜だけ、上位2銘柄に半分ずつ": 0.18
-  },
-  "probs_now": {
-   "毎晩1位候補に全額（要確認だけの夜も買う）": 23.95,
-   "毎晩上位2銘柄に半分ずつ": 23.9,
-   "S・A・ストップ高張り付きがある夜だけ1位に全額、ない夜は休む": 18.81,
-   "S・A・張り付きがある夜だけ、上位2銘柄に半分ずつ": 19.11
-  }
- },
  "strategy": {
   "mode": "top10",
   "goal": "トップ10（入賞）。平均を少し増やすより、大きく上がる可能性に賭ける",
@@ -307,8 +146,6 @@
   "top10_line_date": "2026-11-12",
   "top10_line_final_est": 3750000,
   "gap_to_now_line": 89200,
-  "gap_to_final_est": 1433400,
-  "nights_left": 1,
-  "need_per_night_pct": 47.8
+  "gap_to_final_est": 1433400
  }
 }
