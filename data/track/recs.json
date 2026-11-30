@@ -667,7 +667,8 @@
 "category": "AI",
 "label": "",
 "price": 2759.0,
-"result": null
+"result": 0.0,
+"next_day": "2026-11-30"
 },
 {
 "base_day": "2026-11-27",
@@ -677,7 +678,8 @@
 "category": "A",
 "label": "優待新設・拡充",
 "price": 3015.0,
-"result": null
+"result": 0.06467661691542292,
+"next_day": "2026-11-30"
 },
 {
 "base_day": "2026-11-27",
@@ -687,6 +689,7 @@
 "category": "A",
 "label": "優待新設・拡充",
 "price": 3015.0,
-"result": null
+"result": 0.06467661691542292,
+"next_day": "2026-11-30"
 }
 ]

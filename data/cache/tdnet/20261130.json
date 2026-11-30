@@ -1,9 +1,279 @@
 {
 "date": "2026-11-30",
-"fetched_at": "2026-11-30T12:18:51.155829+09:00",
+"fetched_at": "2026-11-30T16:11:15.421473+09:00",
 "complete": false,
-"total_all_markets": 31,
+"total_all_markets": 159,
 "items": [
+{
+"Tdnet": {
+"id": "1298532",
+"pubdate": "2026-11-30 15:40:00",
+"company_code": "40620",
+"company_name": "イビデン",
+"title": "高機能ICパッケージ基板向け設備投資（固定資産の取得）に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261126586647.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298574",
+"pubdate": "2026-11-30 15:30:00",
+"company_code": "45020",
+"company_name": "武田薬",
+"title": "第150期中間期 事業活動のご報告",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588218.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名札福",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298582",
+"pubdate": "2026-11-30 15:30:00",
+"company_code": "49330",
+"company_name": "Ｉｎｅ",
+"title": "（訂正）「ＭＢＯの実施に関する賛同及び応募中立の意見表明のお知らせ」の一部訂正について",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588857.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298583",
+"pubdate": "2026-11-30 15:30:00",
+"company_code": "49330",
+"company_name": "Ｉｎｅ",
+"title": "（訂正）公開買付開始公告の訂正に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588844.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298604",
+"pubdate": "2026-11-30 15:30:00",
+"company_code": "70590",
+"company_name": "コプロＨＤ",
+"title": "主要株主の異動に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261124585321.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298618",
+"pubdate": "2026-11-30 15:30:00",
+"company_code": "90220",
+"company_name": "ＪＲ東海",
+"title": "自己株式の取得結果および取得終了ならびに自己株式の消却に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588528.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298619",
+"pubdate": "2026-11-30 15:30:00",
+"company_code": "91010",
+"company_name": "郵船",
+"title": "ＮＳユナイテッド海運株式会社株式（証券コード：9110）に対する公開買付けの開始に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588545.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298620",
+"pubdate": "2026-11-30 15:30:00",
+"company_code": "91100",
+"company_name": "ユナイテド海",
+"title": "「日本郵船による当社株式公開買付けへの賛同・応募推奨」及び（訂正）「自己株式公開買付け予定」の一部訂正",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588773.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298517",
+"pubdate": "2026-11-30 15:00:00",
+"company_code": "38080",
+"company_name": "オーケーウェブ",
+"title": "abc株式会社との資本業務提携の解消に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588653.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298518",
+"pubdate": "2026-11-30 15:00:00",
+"company_code": "38080",
+"company_name": "オーケーウェブ",
+"title": "第24回新株予約権の一部取得及び消却に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588656.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298519",
+"pubdate": "2026-11-30 15:00:00",
+"company_code": "38080",
+"company_name": "オーケーウェブ",
+"title": "資金使途の変更に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588660.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298526",
+"pubdate": "2026-11-30 14:45:00",
+"company_code": "42060",
+"company_name": "アイカ工",
+"title": "2027年3月期第2四半期(中間期) 決算説明会",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588616.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298509",
+"pubdate": "2026-11-30 14:00:00",
+"company_code": "34610",
+"company_name": "パルマ",
+"title": "収益不動産（セルフストレージ施設）の取得に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588371.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298512",
+"pubdate": "2026-11-30 14:00:00",
+"company_code": "72830",
+"company_name": "愛三工",
+"title": "自己株式の消却完了に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588523.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298513",
+"pubdate": "2026-11-30 14:00:00",
+"company_code": "73800",
+"company_name": "十六ＦＧ",
+"title": "自己株式の取得状況及び取得終了に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588685.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名",
+"update_history": null
+}
+},
 {
 "Tdnet": {
 "id": "1298497",

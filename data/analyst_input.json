@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T12:18:50.240232+09:00",
- "base_day": "2026-11-27",
- "deadline": "2026-11-30T07:59:00+09:00",
- "price_source": "名証 日報",
+ "generated_at": "2026-11-30T16:11:14.598761+09:00",
+ "base_day": "2026-11-30",
+ "deadline": "2026-12-01T07:59:00+09:00",
+ "price_source": "名証 相場表（速報）",
  "rules": {
   "prefer": "上がった割合より「大きく上がる可能性」を優先する：ストップ高張り付き＞TOB＞決算サプライズ・上方修正の小〜中型株＞そのほかの好材料",
   "unverified": "中身を確かめられなくても、タイトルと検証が強い好材料なら自信度「中」で買ってよい。悪材料が混ざる・PTSで売られているものは買わない",
@@ -13,85 +13,9 @@
   "search": "Web検索は1銘柄2〜3回まで。調査は短く",
   "every_night": "毎晩300万円の枠いっぱいに必ず買う（現金のまま寝ない）。見送りは、どの候補にも悪材料が見つかったときだけ"
  },
- "candidates": [
-  {
-   "code": "5992",
-   "name": "中央発條",
-   "category": "A",
-   "score": 80,
-   "single": false,
-   "price": 3015.0,
-   "price_note": "名証の最終気配",
-   "quote_only": true,
-   "unit": 100,
-   "shares_for_budget": 900,
-   "tob_price": null,
-   "tob_gap_pct": null,
-   "model_prob": null,
-   "items": [
-    {
-     "time": "11/30 11:30",
-     "title": "株主優待制度の導入に関するお知らせ",
-     "pdf": "https://www.release.tdnet.info/inbs/140120261126587057.pdf",
-     "labels": [
-      {
-       "cat": "A",
-       "label": "優待新設・拡充",
-       "backtest_next_day": {
-        "up": 75.74,
-        "mean": 5.03,
-        "median": 3.54,
-        "p10": -3.41,
-        "n": 470
-       }
-      }
-     ]
-    }
-   ],
-   "ir_check": {
-    "status": "not_found",
-    "ir_page": "https://www.chkk.co.jp/ir/index.html",
-    "recent": [],
-    "also_checked": [
-     "https://www.chkk.co.jp/"
-    ],
-    "checked": "2026-11-30T03:18",
-    "for_title": "株主優待制度の導入に関するお知らせ"
-   }
-  }
- ],
- "other_after_close_count": 11,
- "earnings_only": [
-  {
-   "code": "7488",
-   "name": "ヤガミ",
-   "category": "INFO",
-   "score": 0,
-   "single": true,
-   "price": 4340.0,
-   "price_note": "名証の終値",
-   "quote_only": false,
-   "unit": 100,
-   "shares_for_budget": 600,
-   "tob_price": null,
-   "tob_gap_pct": null,
-   "model_prob": null,
-   "items": [
-    {
-     "time": "11/27 17:40",
-     "title": "(訂正・数値データ訂正)「2027年4月期 第2四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正について",
-     "pdf": "https://www.release.tdnet.info/inbs/140120261127588054.pdf",
-     "labels": []
-    }
-   ],
-   "ir_check": {
-    "status": "unreachable",
-    "ir_page": "https://www.yagami-inc.co.jp/index.html",
-    "checked": "2026-11-30T02:46",
-    "for_title": "(訂正・数値データ訂正)「2027年4月期 第2四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正について"
-   }
-  }
- ],
+ "candidates": [],
+ "other_after_close_count": 4,
+ "earnings_only": [],
  "stop_limits": [],
  "tob_tracker": [
   {
@@ -172,7 +96,7 @@
    "single": true,
    "offer_price": 570.0,
    "first_day_price": 575.0,
-   "price_now": 404.0
+   "price_now": 403.0
   },
   {
    "code": "7986",
@@ -182,7 +106,7 @@
    "single": false,
    "offer_price": null,
    "first_day_price": 2078.0,
-   "price_now": 1848.0
+   "price_now": 1815.0
   }
  ],
  "strategy": {
