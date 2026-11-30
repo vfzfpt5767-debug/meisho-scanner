@@ -668,5 +668,25 @@
 "label": "",
 "price": 2759.0,
 "result": null
+},
+{
+"base_day": "2026-11-27",
+"source": "rule_top",
+"code": "5992",
+"name": "中央発條",
+"category": "A",
+"label": "優待新設・拡充",
+"price": 3015.0,
+"result": null
+},
+{
+"base_day": "2026-11-27",
+"source": "rule_sa",
+"code": "5992",
+"name": "中央発條",
+"category": "A",
+"label": "優待新設・拡充",
+"price": 3015.0,
+"result": null
 }
 ]
