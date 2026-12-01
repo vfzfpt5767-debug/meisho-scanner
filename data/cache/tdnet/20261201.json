@@ -1,16 +1,17 @@
 {
 "date": "2026-12-01",
-"fetched_at": "2026-12-01T17:11:33.438439+09:00",
+"fetched_at": "2026-12-01T18:41:09.610624+09:00",
 "complete": false,
-"total_all_markets": 394,
+"total_all_markets": 403,
 "items": [
 {
+"Tdnet": {
 "id": "1299132",
 "pubdate": "2026-12-01 17:00:00",
 "company_code": "44450",
 "company_name": "Ｇ－リビンＴ",
 "title": "自己株式の取得状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201590186.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590186.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -19,14 +20,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299139",
 "pubdate": "2026-12-01 17:00:00",
 "company_code": "79530",
 "company_name": "菊水化学工業",
 "title": "自己株式の取得及び自己株式立会外買付取引（ToSTNeT-3）による自己株式買付けに関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201590137.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590137.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -35,14 +38,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299140",
 "pubdate": "2026-12-01 17:00:00",
 "company_code": "83160",
 "company_name": "三井住友",
 "title": "自己株式の取得状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261130589097.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130589097.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -51,14 +56,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299116",
 "pubdate": "2026-12-01 16:30:00",
 "company_code": "35380",
 "company_name": "ウイルプラスＨＤ",
 "title": "主要株主及び主要株主である筆頭株主の異動（予定）並びに当社に対する公開買付けに準ずる行為として政令で定める買い集め行為に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201590095.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590095.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -67,14 +74,16 @@
 "url_xbrl": null,
 "markets_string": "東",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299117",
 "pubdate": "2026-12-01 16:30:00",
 "company_code": "40630",
 "company_name": "信越化",
 "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201589566.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589566.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -83,30 +92,34 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299046",
 "pubdate": "2026-12-01 16:00:00",
 "company_code": "22070",
 "company_name": "ｍｅｉｔｏ",
 "title": "特別利益の計上および業績予想の修正に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201589867.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589867.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
 "url_report_type_earnings_forecast": null,
 "url_report_type_expected_dividends": null,
-"url_xbrl": "https://www.release.tdnet.info/inbs/091220261201589867.zip",
+"url_xbrl": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/091220261201589867.zip",
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299057",
 "pubdate": "2026-12-01 16:00:00",
 "company_code": "37750",
 "company_name": "ガイアックス",
 "title": "自己株式の取得状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201589807.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589807.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -115,14 +128,16 @@
 "url_xbrl": null,
 "markets_string": "名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299072",
 "pubdate": "2026-12-01 16:00:00",
 "company_code": "55890",
 "company_name": "オートサーバー",
 "title": "2026年12月期11月度 ASNET取引台数実績（速報値）",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201589621.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589621.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -131,14 +146,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299090",
 "pubdate": "2026-12-01 16:00:00",
 "company_code": "79120",
 "company_name": "大日印",
 "title": "（開示事項の経過）オーストリア上場企業「AUSTRIACARD HOLDINGS AG」株式の公開買付けの決済完了に伴う子会社の異動及び追加の公開買付期間の結果",
-"document_url": "https://www.release.tdnet.info/inbs/140120261130589241.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130589241.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -147,14 +164,16 @@
 "url_xbrl": null,
 "markets_string": "東",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299091",
 "pubdate": "2026-12-01 16:00:00",
 "company_code": "79460",
 "company_name": "光陽社",
 "title": "自己株式の取得状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201589590.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589590.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -163,14 +182,16 @@
 "url_xbrl": null,
 "markets_string": "名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299094",
 "pubdate": "2026-12-01 16:00:00",
 "company_code": "83060",
 "company_name": "三菱ＵＦＪ",
 "title": "自己株式の取得状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201590073.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590073.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -179,14 +200,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299096",
 "pubdate": "2026-12-01 16:00:00",
 "company_code": "83090",
 "company_name": "三井住友トラストＧ",
 "title": "自己株式の取得状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201589399.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589399.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -195,14 +218,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1298906",
 "pubdate": "2026-12-01 15:40:00",
 "company_code": "66760",
 "company_name": "ＢＵＦＦＡＬＯ",
 "title": "自己株式の取得状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201589368.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589368.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -211,14 +236,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1298914",
 "pubdate": "2026-12-01 15:30:00",
 "company_code": "212A0",
 "company_name": "フィットイージー",
 "title": "2027年10月期　11月度　主要KPI（会員数及び店舗数）についてのお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201590046.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590046.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -227,14 +254,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1298961",
 "pubdate": "2026-12-01 15:30:00",
 "company_code": "43610",
 "company_name": "川口化",
 "title": "中期経営計画(126期-130期)策定に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261127587803.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261127587803.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -243,14 +272,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1298980",
 "pubdate": "2026-12-01 15:30:00",
 "company_code": "53320",
 "company_name": "ＴＯＴＯ",
 "title": "自己株式の取得状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201589673.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589673.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -259,30 +290,34 @@
 "url_xbrl": null,
 "markets_string": "東名福",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299010",
 "pubdate": "2026-12-01 15:30:00",
 "company_code": "73800",
 "company_name": "十六ＦＧ",
 "title": "業績予想の修正及び配当予想の修正（増配）に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201589455.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589455.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
 "url_report_type_earnings_forecast": null,
 "url_report_type_expected_dividends": null,
-"url_xbrl": "https://www.release.tdnet.info/inbs/091220261201589455.zip",
+"url_xbrl": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/091220261201589455.zip",
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299012",
 "pubdate": "2026-12-01 15:30:00",
 "company_code": "73890",
 "company_name": "あいちＦＧ",
 "title": "自己株式の取得状況に関するお知らせ（会社法第165条第2項の規定による定款の定めに基づく自己株式の取得）",
-"document_url": "https://www.release.tdnet.info/inbs/140120261119583526.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261119583526.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -291,14 +326,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1299025",
 "pubdate": "2026-12-01 15:30:00",
 "company_code": "89040",
 "company_name": "ＡＶＡＮＴＩＡ",
 "title": "自己株式の取得状況（途中経過）に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201589447.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589447.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -307,14 +344,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1298883",
 "pubdate": "2026-12-01 15:00:00",
 "company_code": "30660",
 "company_name": "ＪＢイレブン",
 "title": "第三者割当による第７回新株予約権及び第８回新株予約権 （行使価額修正型新株予約権への転換権付）の月間行使状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261130589211.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130589211.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -323,14 +362,16 @@
 "url_xbrl": null,
 "markets_string": "名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1298873",
 "pubdate": "2026-12-01 14:00:00",
 "company_code": "85220",
 "company_name": "名古屋銀",
 "title": "特定子会社の異動に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261130588753.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588753.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -339,14 +380,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1298860",
 "pubdate": "2026-12-01 13:30:00",
 "company_code": "63390",
 "company_name": "新東工",
 "title": "自己株式の取得状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261130588257.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588257.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -355,14 +398,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1298812",
 "pubdate": "2026-12-01 11:00:00",
 "company_code": "99870",
 "company_name": "スズケン",
 "title": "自己株式の取得状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261130588212.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588212.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -371,14 +416,16 @@
 "url_xbrl": null,
 "markets_string": "東名札",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1298799",
 "pubdate": "2026-12-01 10:30:00",
 "company_code": "77230",
 "company_name": "愛知時",
 "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および自己株式の取得終了に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261201589304.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589304.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -387,14 +434,16 @@
 "url_xbrl": null,
 "markets_string": "東名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1298778",
 "pubdate": "2026-12-01 10:00:00",
 "company_code": "18690",
 "company_name": "名工建",
 "title": "自己株式の取得状況に関するお知らせ",
-"document_url": "https://www.release.tdnet.info/inbs/140120261130589163.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130589163.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -403,14 +452,16 @@
 "url_xbrl": null,
 "markets_string": "名",
 "update_history": null
+}
 },
 {
+"Tdnet": {
 "id": "1298755",
 "pubdate": "2026-12-01 08:45:00",
 "company_code": "80310",
 "company_name": "三井物産",
 "title": "自己株式の取得状況（途中経過）",
-"document_url": "https://www.release.tdnet.info/inbs/140120261130589181.pdf",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130589181.pdf",
 "url_report_type_summary": null,
 "url_report_type_fs_consolidated": null,
 "url_report_type_fs_non_consolidated": null,
@@ -419,6 +470,7 @@
 "url_xbrl": null,
 "markets_string": "東名札福",
 "update_history": null
+}
 }
 ]
 }
