@@ -1,7 +1,26 @@
 {
 "date": "2026-12-01",
-"fetched_at": "2026-12-01T07:52:01.988980+09:00",
+"fetched_at": "2026-12-01T09:20:11.440225+09:00",
 "complete": false,
-"total_all_markets": 0,
-"items": []
+"total_all_markets": 19,
+"items": [
+{
+"Tdnet": {
+"id": "1298755",
+"pubdate": "2026-12-01 08:45:00",
+"company_code": "80310",
+"company_name": "三井物産",
+"title": "自己株式の取得状況（途中経過）",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130589181.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名札福",
+"update_history": null
+}
+}
+]
 }

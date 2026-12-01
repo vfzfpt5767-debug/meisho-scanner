@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T07:52:01.119578+09:00",
+"generated_at": "2026-12-01T09:20:10.413361+09:00",
 "base_day": "2026-11-30",
 "deadline": "2026-12-01T07:59:00+09:00",
 "price_source": "名証 日報",
@@ -77,6 +77,40 @@
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": false
+},
+{
+"code": "8031",
+"name": "三井物産",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "08:45",
+"date": "12/01",
+"title": "自己株式の取得状況（途中経過）",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130589181.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 4756.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 4756.0,
+"shares": 600,
+"cost": 2853600.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
 },
 {
 "code": "9022",
