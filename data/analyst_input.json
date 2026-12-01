@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:56:04.226519+09:00",
+ "generated_at": "2026-12-01T21:17:38.533366+09:00",
  "base_day": "2026-12-01",
  "deadline": "2026-12-02T07:59:00+09:00",
  "price_source": "名証 日報",
@@ -197,31 +197,31 @@
  ],
  "errors": [],
  "portfolio": {
-  "cash": 2557600.0,
+  "cash": 2429100.0,
   "total": 5316600.0,
   "profit": 2316600.0,
-  "term_left": 3000000,
+  "term_left": 112500.0,
   "term_open": true,
   "single_bought": true,
   "holdings": [
    {
-    "code": "1438",
-    "name": "岐阜造園",
-    "shares": 1000,
-    "buy_price": 2759.0,
-    "buy_date": "2026-11-27",
-    "price": 2759.0,
+    "code": "7380",
+    "name": "十六フィナンシャルグループ",
+    "shares": 1400,
+    "buy_price": 2062.5,
+    "buy_date": "2026-12-01",
+    "price": 2062.5,
     "pnl_pct": 0.0,
     "single": false,
     "quote_only": true,
     "unit": 100,
-    "warnings": [
-     "TOB価格に到達（差+0.4%）"
-    ],
+    "warnings": [],
     "notices": [],
-    "cautions": [],
-    "sell_rule": "TOB価格2,770円との差が+0.4%（1%以内）→ 今夜売る",
-    "material": "TOB（S）"
+    "cautions": [
+     "要確認の開示：業績予想の修正"
+    ],
+    "sell_rule": "12/2(水)の終値で売る予定（買ってから1営業日後）。検証：上方修正でストップ高にならなかった銘柄は1営業日後の終値で売るのが一番よい（平均+2.7%・中央値+1.8%・n=245）",
+    "material": "上方修正"
    }
   ]
  },
