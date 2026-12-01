@@ -2,9 +2,11 @@
 # holdings.csv・cash.csv を直して main に保存 → LINEで「記録しました：…」を送る → ページを作り直す
 name: line-event
 
+# 2026-12-01 名証コンテスト終了のため自動起動を停止（再開するときは下の # を外して、workflow_dispatch の上に戻す）
+#  repository_dispatch:
+#    types: [line-event]
 on:
-  repository_dispatch:
-    types: [line-event]
+  workflow_dispatch:
 
 permissions:
   contents: write

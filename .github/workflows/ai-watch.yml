@@ -3,11 +3,12 @@
 # ※ GitHub の都合で、予定時刻から数分〜数十分遅れることがある。
 name: ai-watch
 
+# 2026-12-01 名証コンテスト終了のため自動起動を停止（再開するときは下の # を外して、workflow_dispatch の上に戻す）
+#  schedule:
+#    - cron: "30 13 * * *"  # 予備。本番は Cloudflare Worker の定時起動（repository_dispatch: ai-watch）
+#  repository_dispatch:
+#    types: [ai-watch]
 on:
-  schedule:
-    - cron: "30 13 * * *"  # 予備。本番は Cloudflare Worker の定時起動（repository_dispatch: ai-watch）
-  repository_dispatch:
-    types: [ai-watch]
   workflow_dispatch:
 
 permissions:

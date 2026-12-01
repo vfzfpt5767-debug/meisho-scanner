@@ -2,9 +2,11 @@
 # → main で scan を起動する（AIはすでに動いているので、scan からAIは起動しない）。
 name: scan-request
 
+# 2026-12-01 名証コンテスト終了のため自動起動を停止（再開するときは下の # を外して、workflow_dispatch の上に戻す）
+#  push:
+#    branches: ["claude/scan-request"]
 on:
-  push:
-    branches: ["claude/scan-request"]
+  workflow_dispatch:
 
 permissions:
   actions: write

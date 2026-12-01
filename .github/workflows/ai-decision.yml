@@ -3,10 +3,12 @@
 # テストモード（decisions/test/）は LINE に「【テスト】AIの結論」を送るだけ（保有・現金・ページは変えない）
 name: ai-decision
 
+# 2026-12-01 名証コンテスト終了のため自動起動を停止（再開するときは下の # を外して、workflow_dispatch の上に戻す）
+#  push:
+#    branches: ["claude/ai-decisions"]
+#    paths: ["decisions/**"]
 on:
-  push:
-    branches: ["claude/ai-decisions"]
-    paths: ["decisions/**"]
+  workflow_dispatch:
 
 permissions:
   contents: write

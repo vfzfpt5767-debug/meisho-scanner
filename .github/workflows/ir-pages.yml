@@ -4,12 +4,13 @@
 # 探し方（scanner/ir.py）や手入力の一覧（data/ir_sources.csv）を main で変えたときも、すぐに作り直す。
 name: ir-pages
 
+# 2026-12-01 名証コンテスト終了のため自動起動を停止（再開するときは下の # を外して、workflow_dispatch の上に戻す）
+#  schedule:
+#    - cron: "17 3 * * 1"
+#  push:
+#    branches: ["main"]
+#    paths: ["scanner/ir.py", "data/ir_sources.csv"]
 on:
-  schedule:
-    - cron: "17 3 * * 1"
-  push:
-    branches: ["main"]
-    paths: ["scanner/ir.py", "data/ir_sources.csv"]
   workflow_dispatch:
 
 permissions:

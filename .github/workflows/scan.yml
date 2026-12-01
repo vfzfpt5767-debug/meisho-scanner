@@ -10,19 +10,20 @@
 #   20:55 JST（11:55 UTC）は、21:15 のAIアナリストの前に入力を新しくするための回。
 name: scan
 
+# 2026-12-01 名証コンテスト終了のため自動起動を停止（再開するときは下の # を外して、workflow_dispatch の上に戻す）
+#  schedule:
+#    - cron: "10 7 * * 1-5"
+#    - cron: "10 8 * * 1-5"
+#    - cron: "40 9 * * 1-5"
+#    - cron: "40 11 * * 1-5"
+#    - cron: "55 11 * * 1-5"
+#    - cron: "40 13 * * 1-5"
+#    # 朝レポート 6:20 JST = 21:20 UTC（前日）/ 7:05 JST = 22:05 UTC（前日）。日〜木のUTC＝月〜金のJST
+#    - cron: "20 21 * * 0-4"
+#    - cron: "5 22 * * 0-4"
+#  repository_dispatch:
+#    types: [scan]  # Cloudflare Worker の定時起動（時刻指定と同じ扱い：休業日は動かさない）
 on:
-  schedule:
-    - cron: "10 7 * * 1-5"
-    - cron: "10 8 * * 1-5"
-    - cron: "40 9 * * 1-5"
-    - cron: "40 11 * * 1-5"
-    - cron: "55 11 * * 1-5"
-    - cron: "40 13 * * 1-5"
-    # 朝レポート 6:20 JST = 21:20 UTC（前日）/ 7:05 JST = 22:05 UTC（前日）。日〜木のUTC＝月〜金のJST
-    - cron: "20 21 * * 0-4"
-    - cron: "5 22 * * 0-4"
-  repository_dispatch:
-    types: [scan]  # Cloudflare Worker の定時起動（時刻指定と同じ扱い：休業日は動かさない）
   workflow_dispatch:
     inputs:
       skip_ai:
