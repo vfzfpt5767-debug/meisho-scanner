@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:26:14.024487+09:00",
+ "generated_at": "2026-12-01T13:11:07.863149+09:00",
  "base_day": "2026-11-30",
  "deadline": "2026-12-01T07:59:00+09:00",
  "price_source": "名証 日報",
@@ -18,7 +18,7 @@
    "code": "7723",
    "name": "愛知時計電機",
    "category": "A",
-   "score": 48,
+   "score": 53,
    "single": false,
    "price": 2667.0,
    "price_note": "名証の最終気配",
@@ -44,6 +44,18 @@
         "p10": -4.32,
         "n": 1729
        }
+      }
+     ]
+    },
+    {
+     "time": "12/01 10:30",
+     "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および自己株式の取得終了に関するお知らせ",
+     "pdf": "https://www.release.tdnet.info/inbs/140120261201589304.pdf",
+     "labels": [
+      {
+       "cat": "INFO",
+       "label": "自社株買いの経過",
+       "backtest_next_day": null
       }
      ]
     }
@@ -78,7 +90,7 @@
       "date": "2026-10-21"
      }
     ],
-    "checked": "2026-12-01T00:20",
+    "checked": "2026-12-01T04:11",
     "for_title": "自己株式の取得および自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ"
    }
   },
@@ -130,7 +142,7 @@
    "ir_check": {
     "status": "unreachable",
     "ir_page": "https://www.asahiseiki-mfg.co.jp/",
-    "checked": "2026-12-01T00:20",
+    "checked": "2026-12-01T04:11",
     "for_title": "特別利益（投資有価証券売却益）の計上及び業績予想の修正に関するお知らせ"
    }
   },
@@ -220,6 +232,11 @@
     "ir_page": "https://www.ichibanya.co.jp/",
     "recent": [
      {
+      "text": "2026年12月01日 商品情報 今回のネコイチグッズはおすわりチャームだニャッ！ 「NeCo壱セット第6弾」を12月1",
+      "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/3a18d3812b578f53a7626bc44293d5ac6966d7fe.pdf",
+      "date": "2026-12-01"
+     },
+     {
       "text": "2026年11月27日 商品情報 冬野菜が楽しめるカレーが、今年も登場！ ココイチ、「かぼちゃと冬野菜スープカレー」「か",
       "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/29c20812673cf48e9f150f7b8fa36886ff307b3d.pdf",
       "date": "2026-11-27"
@@ -238,19 +255,14 @@
       "text": "2026年11月20日 商品情報 今年はプレミアム福袋が新登場！「ココイチ福袋2027」を12月25日より店頭にて数量限",
       "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/9c489736c2a872bdc370b9455be85a0e81d83f0e.pdf",
       "date": "2026-11-20"
-     },
-     {
-      "text": "2026年11月17日 商品情報 映画『VIVANT』公開記念！ TBS系日曜劇場『VIVANT』×ココイチ 「トムヤム",
-      "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/ca455c34a9fb4988b14174d6f132f3928e162073.pdf",
-      "date": "2026-11-17"
      }
     ],
-    "checked": "2026-12-01T00:20",
+    "checked": "2026-12-01T04:11",
     "for_title": "KJ011株式会社による当社株券に対する公開買付けの開始予定に関する賛同の意見表明及び応募推奨のお知らせ"
    }
   }
  ],
- "other_after_close_count": 5,
+ "other_after_close_count": 7,
  "earnings_only": [],
  "stop_limits": [],
  "tob_tracker": [

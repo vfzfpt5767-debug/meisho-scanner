@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T09:26:14.024487+09:00",
+"generated_at": "2026-12-01T13:11:07.863149+09:00",
 "base_day": "2026-11-30",
 "deadline": "2026-12-01T07:59:00+09:00",
 "price_source": "名証 日報",
@@ -11,7 +11,7 @@
 "division": "プレミア",
 "unit": 100,
 "category": "A",
-"score": 48,
+"score": 53,
 "items": [
 {
 "time": "17:00",
@@ -24,6 +24,20 @@
 "label": "自社株買い",
 "score": 48,
 "reason": "自己株式取得の決定（規模＝発行済株式に対する%はPDFで確認）"
+}
+]
+},
+{
+"time": "10:30",
+"date": "12/01",
+"title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および自己株式の取得終了に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589304.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
 }
 ]
 }
@@ -108,6 +122,74 @@
 "nse_quote": 4756.0,
 "shares": 600,
 "cost": 2853600.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "1869",
+"name": "名工建設",
+"single": true,
+"division": "メイン",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "10:00",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130589163.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 1863.0,
+"price_note": "名証の終値",
+"nse_close": 1863.0,
+"nse_quote": null,
+"shares": 1600,
+"cost": 2980800.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": false
+},
+{
+"code": "9987",
+"name": "スズケン",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "11:00",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130588212.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 2879.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 2879.0,
+"shares": 1000,
+"cost": 2879000.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": true

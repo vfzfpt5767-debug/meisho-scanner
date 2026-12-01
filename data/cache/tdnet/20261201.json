@@ -1,9 +1,63 @@
 {
 "date": "2026-12-01",
-"fetched_at": "2026-12-01T09:26:14.874543+09:00",
+"fetched_at": "2026-12-01T13:11:09.629210+09:00",
 "complete": false,
-"total_all_markets": 19,
+"total_all_markets": 89,
 "items": [
+{
+"Tdnet": {
+"id": "1298812",
+"pubdate": "2026-12-01 11:00:00",
+"company_code": "99870",
+"company_name": "スズケン",
+"title": "自己株式の取得状況に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588212.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名札",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298799",
+"pubdate": "2026-12-01 10:30:00",
+"company_code": "77230",
+"company_name": "愛知時",
+"title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および自己株式の取得終了に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589304.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "東名",
+"update_history": null
+}
+},
+{
+"Tdnet": {
+"id": "1298778",
+"pubdate": "2026-12-01 10:00:00",
+"company_code": "18690",
+"company_name": "名工建",
+"title": "自己株式の取得状況に関するお知らせ",
+"document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130589163.pdf",
+"url_report_type_summary": null,
+"url_report_type_fs_consolidated": null,
+"url_report_type_fs_non_consolidated": null,
+"url_report_type_earnings_forecast": null,
+"url_report_type_expected_dividends": null,
+"url_xbrl": null,
+"markets_string": "名",
+"update_history": null
+}
+},
 {
 "Tdnet": {
 "id": "1298755",
