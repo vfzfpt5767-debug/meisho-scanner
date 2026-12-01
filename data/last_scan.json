@@ -1,8 +1,8 @@
 {
-"generated_at": "2026-12-01T16:11:10.495073+09:00",
+"generated_at": "2026-12-01T17:11:32.195224+09:00",
 "base_day": "2026-12-01",
 "deadline": "2026-12-02T07:59:00+09:00",
-"price_source": "名証 相場表（速報）",
+"price_source": "名証 日報",
 "cards": [
 {
 "code": "7380",
@@ -40,6 +40,40 @@
 "nse_quote": 2062.5,
 "shares": 1400,
 "cost": 2887500.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "7953",
+"name": "菊水化学工業",
+"single": false,
+"division": "メイン",
+"unit": 100,
+"category": "A",
+"score": 48,
+"items": [
+{
+"time": "17:00",
+"date": "12/01",
+"title": "自己株式の取得及び自己株式立会外買付取引（ToSTNeT-3）による自己株式買付けに関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201590137.pdf",
+"tags": [
+{
+"cat": "A",
+"label": "自社株買い",
+"score": 48,
+"reason": "自己株式取得の決定（規模＝発行済株式に対する%はPDFで確認）"
+}
+]
+}
+],
+"price": 402.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 402.0,
+"shares": 7400,
+"cost": 2974800.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": true
@@ -357,6 +391,74 @@
 "quote_only": true
 },
 {
+"code": "4445",
+"name": "リビン・テクノロジーズ",
+"single": false,
+"division": "メイン",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "17:00",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201590186.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 1681.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 1681.0,
+"shares": 1700,
+"cost": 2857700.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "8316",
+"name": "三井住友フィナンシャルグループ",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "17:00",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130589097.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 3155.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 3155.0,
+"shares": 900,
+"cost": 2839500.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
 "code": "212A",
 "name": "フィットイージー",
 "single": false,
@@ -454,6 +556,40 @@
 "nse_quote": 2820.0,
 "shares": 1000,
 "cost": 2820000.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "4063",
+"name": "信越化学工業",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 0,
+"items": [
+{
+"time": "16:30",
+"date": "12/01",
+"title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589566.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "その他",
+"score": 0,
+"reason": ""
+}
+]
+}
+],
+"price": 6068.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 6068.0,
+"shares": 400,
+"cost": 2427200.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": true
