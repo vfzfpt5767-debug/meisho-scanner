@@ -1,71 +1,63 @@
 {
-"generated_at": "2026-12-01T13:11:07.863149+09:00",
-"base_day": "2026-11-30",
-"deadline": "2026-12-01T07:59:00+09:00",
-"price_source": "名証 日報",
+"generated_at": "2026-12-01T16:11:10.495073+09:00",
+"base_day": "2026-12-01",
+"deadline": "2026-12-02T07:59:00+09:00",
+"price_source": "名証 相場表（速報）",
 "cards": [
 {
-"code": "7723",
-"name": "愛知時計電機",
+"code": "7380",
+"name": "十六フィナンシャルグループ",
 "single": false,
 "division": "プレミア",
 "unit": 100,
 "category": "A",
-"score": 53,
+"score": 63,
 "items": [
 {
-"time": "17:00",
-"date": "11/30",
-"title": "自己株式の取得および自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588990.pdf",
+"time": "15:30",
+"date": "12/01",
+"title": "業績予想の修正及び配当予想の修正（増配）に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589455.pdf",
 "tags": [
 {
-"cat": "A",
-"label": "自社株買い",
-"score": 48,
-"reason": "自己株式取得の決定（規模＝発行済株式に対する%はPDFで確認）"
-}
-]
+"cat": "CHECK",
+"label": "業績予想の修正",
+"score": 40,
+"reason": "上方か下方かタイトルでは不明。PDFで確認"
 },
 {
-"time": "10:30",
-"date": "12/01",
-"title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および自己株式の取得終了に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261201589304.pdf",
-"tags": [
-{
-"cat": "INFO",
-"label": "自社株買いの経過",
-"score": 5,
-"reason": "自社株買いの途中経過・結果"
+"cat": "A",
+"label": "増配",
+"score": 58,
+"reason": "配当の増額・復活・記念配当"
 }
 ]
 }
 ],
-"price": 2667.0,
+"price": 2062.5,
 "price_note": "名証の最終気配",
 "nse_close": null,
-"nse_quote": 2667.0,
-"shares": 1100,
-"cost": 2933700.0,
+"nse_quote": 2062.5,
+"shares": 1400,
+"cost": 2887500.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": true
 },
 {
-"code": "6111",
-"name": "旭精機工業",
-"single": true,
-"division": "メイン",
+"code": "2207",
+"name": "ｍｅｉｔｏ",
+"single": false,
+"division": "プレミア",
 "unit": 100,
 "category": "A",
 "score": 45,
 "items": [
 {
-"time": "16:30",
-"date": "11/30",
-"title": "特別利益（投資有価証券売却益）の計上及び業績予想の修正に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261126586863.pdf",
+"time": "16:00",
+"date": "12/01",
+"title": "特別利益の計上および業績予想の修正に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589867.pdf",
 "tags": [
 {
 "cat": "CHECK",
@@ -82,16 +74,392 @@
 ]
 }
 ],
-"price": 1949.0,
+"price": 3730.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 3730.0,
+"shares": 800,
+"cost": 2984000.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "5332",
+"name": "ＴＯＴＯ",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "15:30",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589673.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 5429.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 5429.0,
+"shares": 500,
+"cost": 2714500.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "7389",
+"name": "あいちフィナンシャルグループ",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "15:30",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ（会社法第165条第2項の規定による定款の定めに基づく自己株式の取得）",
+"pdf": "https://www.release.tdnet.info/inbs/140120261119583526.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 1538.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 1538.0,
+"shares": 1900,
+"cost": 2922200.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "8904",
+"name": "ＡＶＡＮＴＩＡ",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "15:30",
+"date": "12/01",
+"title": "自己株式の取得状況（途中経過）に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589447.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 829.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 829.0,
+"shares": 3600,
+"cost": 2984400.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "6676",
+"name": "バッファロー",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "15:40",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589368.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 3365.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 3365.0,
+"shares": 800,
+"cost": 2692000.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "3775",
+"name": "ガイアックス",
+"single": true,
+"division": "ネクスト",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "16:00",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589807.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 407.0,
 "price_note": "名証の終値",
-"nse_close": 1949.0,
+"nse_close": 407.0,
 "nse_quote": null,
-"shares": 1500,
-"cost": 2923500.0,
+"shares": 7300,
+"cost": 2971100.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": false
 },
+{
+"code": "7946",
+"name": "光陽社",
+"single": true,
+"division": "メイン",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "16:00",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589590.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 350.0,
+"price_note": "名証の終値",
+"nse_close": 350.0,
+"nse_quote": null,
+"shares": 8500,
+"cost": 2975000.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": false
+},
+{
+"code": "8306",
+"name": "三菱ＵＦＪフィナンシャル・グループ",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "16:00",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201590073.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 3274.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 3274.0,
+"shares": 900,
+"cost": 2946600.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "8309",
+"name": "三井住友トラストグループ",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "16:00",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589399.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 1739.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 1739.0,
+"shares": 1700,
+"cost": 2956300.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "212A",
+"name": "フィットイージー",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 0,
+"items": [
+{
+"time": "15:30",
+"date": "12/01",
+"title": "2027年10月期　11月度　主要KPI（会員数及び店舗数）についてのお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201590046.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "その他",
+"score": 0,
+"reason": ""
+}
+]
+}
+],
+"price": 2761.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 2761.0,
+"shares": 1000,
+"cost": 2761000.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "4361",
+"name": "川口化学工業",
+"single": false,
+"division": "メイン",
+"unit": 100,
+"category": "INFO",
+"score": 0,
+"items": [
+{
+"time": "15:30",
+"date": "12/01",
+"title": "中期経営計画(126期-130期)策定に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261127587803.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "その他",
+"score": 0,
+"reason": ""
+}
+]
+}
+],
+"price": 1569.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 1569.0,
+"shares": 1900,
+"cost": 2981100.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+},
+{
+"code": "5589",
+"name": "オートサーバー",
+"single": false,
+"division": "メイン",
+"unit": 100,
+"category": "INFO",
+"score": 0,
+"items": [
+{
+"time": "16:00",
+"date": "12/01",
+"title": "2026年12月期11月度 ASNET取引台数実績（速報値）",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589621.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "その他",
+"score": 0,
+"reason": ""
+}
+]
+}
+],
+"price": 2820.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 2820.0,
+"shares": 1000,
+"cost": 2820000.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
+}
+],
+"before_close": [
 {
 "code": "8031",
 "name": "三井物産",
@@ -116,12 +484,12 @@
 ]
 }
 ],
-"price": 4756.0,
+"price": 4808.0,
 "price_note": "名証の最終気配",
 "nse_close": null,
-"nse_quote": 4756.0,
+"nse_quote": 4808.0,
 "shares": 600,
-"cost": 2853600.0,
+"cost": 2884800.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": true
@@ -150,15 +518,49 @@
 ]
 }
 ],
-"price": 1863.0,
+"price": 1870.0,
 "price_note": "名証の終値",
-"nse_close": 1863.0,
+"nse_close": 1870.0,
 "nse_quote": null,
 "shares": 1600,
-"cost": 2980800.0,
+"cost": 2992000.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": false
+},
+{
+"code": "7723",
+"name": "愛知時計電機",
+"single": false,
+"division": "プレミア",
+"unit": 100,
+"category": "INFO",
+"score": 5,
+"items": [
+{
+"time": "10:30",
+"date": "12/01",
+"title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および自己株式の取得終了に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261201589304.pdf",
+"tags": [
+{
+"cat": "INFO",
+"label": "自社株買いの経過",
+"score": 5,
+"reason": "自社株買いの途中経過・結果"
+}
+]
+}
+],
+"price": 2700.0,
+"price_note": "名証の最終気配",
+"nse_close": null,
+"nse_quote": 2700.0,
+"shares": 1100,
+"cost": 2970000.0,
+"tob_price": null,
+"tob_gap_pct": null,
+"quote_only": true
 },
 {
 "code": "9987",
@@ -184,19 +586,19 @@
 ]
 }
 ],
-"price": 2879.0,
+"price": 2910.5,
 "price_note": "名証の最終気配",
 "nse_close": null,
-"nse_quote": 2879.0,
+"nse_quote": 2910.5,
 "shares": 1000,
-"cost": 2879000.0,
+"cost": 2910500.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": true
 },
 {
-"code": "9022",
-"name": "東海旅客鉄道",
+"code": "6339",
+"name": "新東工業",
 "single": false,
 "division": "プレミア",
 "unit": 100,
@@ -204,10 +606,10 @@
 "score": 5,
 "items": [
 {
-"time": "15:30",
-"date": "11/30",
-"title": "自己株式の取得結果および取得終了ならびに自己株式の消却に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588528.pdf",
+"time": "13:30",
+"date": "12/01",
+"title": "自己株式の取得状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130588257.pdf",
 "tags": [
 {
 "cat": "INFO",
@@ -218,87 +620,19 @@
 ]
 }
 ],
-"price": 4354.0,
+"price": 1045.0,
 "price_note": "名証の最終気配",
 "nse_close": null,
-"nse_quote": 4354.0,
-"shares": 600,
-"cost": 2612400.0,
+"nse_quote": 1045.0,
+"shares": 2800,
+"cost": 2926000.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": true
 },
 {
-"code": "7630",
-"name": "壱番屋",
-"single": false,
-"division": "プレミア",
-"unit": 100,
-"category": "S",
-"score": 15,
-"items": [
-{
-"time": "19:15",
-"date": "11/30",
-"title": "KJ011株式会社による当社株券に対する公開買付けの開始予定に関する賛同の意見表明及び応募推奨のお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130589177.pdf",
-"tags": [
-{
-"cat": "S",
-"label": "TOB対象（意見表明）",
-"score": 100,
-"reason": "他社によるTOB（公開買付け）の対象。TOB価格を tob_prices.csv に入力すると差額を計算します。TOBはまだ開始前（予定）"
-}
-]
-},
-{
-"time": "19:15",
-"date": "11/30",
-"title": "2027年２月期の期末配当予想の修正（無配）及び株主優待制度の廃止に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130589178.pdf",
-"tags": [
-{
-"cat": "BAD",
-"label": "減配・無配",
-"score": -50,
-"reason": "配当の減額・見送り"
-},
-{
-"cat": "BAD",
-"label": "優待廃止",
-"score": -40,
-"reason": "株主優待の廃止"
-}
-]
-},
-{
-"time": "19:15",
-"date": "11/30",
-"title": "KJ011株式会社による株式会社壱番屋（証券コード：7630）に対する 公開買付けの開始予定に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130589179.pdf",
-"tags": [
-{
-"cat": "S",
-"label": "TOB対象",
-"score": 100,
-"reason": "他社によるTOB（公開買付け）の対象。TOB価格を tob_prices.csv に入力すると差額を計算します。TOBはまだ開始前（予定）"
-}
-]
-}
-],
-"price": 1206.0,
-"price_note": "名証の最終気配",
-"nse_close": null,
-"nse_quote": 1206.0,
-"shares": 2400,
-"cost": 2894400.0,
-"tob_price": null,
-"tob_gap_pct": null,
-"quote_only": true
-},
-{
-"code": "4502",
-"name": "武田薬品工業",
+"code": "8522",
+"name": "名古屋銀行",
 "single": false,
 "division": "プレミア",
 "unit": 100,
@@ -306,10 +640,10 @@
 "score": 0,
 "items": [
 {
-"time": "15:30",
-"date": "11/30",
-"title": "第150期中間期 事業活動のご報告",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588218.pdf",
+"time": "14:00",
+"date": "12/01",
+"title": "特定子会社の異動に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130588753.pdf",
 "tags": [
 {
 "cat": "INFO",
@@ -320,382 +654,46 @@
 ]
 }
 ],
-"price": 7185.0,
+"price": 5790.0,
 "price_note": "名証の最終気配",
 "nse_close": null,
-"nse_quote": 7185.0,
-"shares": 400,
-"cost": 2874000.0,
-"tob_price": null,
-"tob_gap_pct": null,
-"quote_only": true
-},
-{
-"code": "7059",
-"name": "コプロ・ホールディングス",
-"single": false,
-"division": "プレミア",
-"unit": 100,
-"category": "INFO",
-"score": 0,
-"items": [
-{
-"time": "15:30",
-"date": "11/30",
-"title": "主要株主の異動に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261124585321.pdf",
-"tags": [
-{
-"cat": "INFO",
-"label": "その他",
-"score": 0,
-"reason": ""
-}
-]
-}
-],
-"price": 887.0,
-"price_note": "名証の最終気配",
-"nse_close": null,
-"nse_quote": 887.0,
-"shares": 3300,
-"cost": 2927100.0,
-"tob_price": null,
-"tob_gap_pct": null,
-"quote_only": true
-},
-{
-"code": "4062",
-"name": "イビデン",
-"single": false,
-"division": "プレミア",
-"unit": 100,
-"category": "INFO",
-"score": 0,
-"items": [
-{
-"time": "15:40",
-"date": "11/30",
-"title": "高機能ICパッケージ基板向け設備投資（固定資産の取得）に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261126586647.pdf",
-"tags": [
-{
-"cat": "INFO",
-"label": "その他",
-"score": 0,
-"reason": ""
-}
-]
-}
-],
-"price": 5600.0,
-"price_note": "名証の最終気配（名証での約定は5,302円）",
-"nse_close": 5302.0,
-"nse_quote": 5600.0,
+"nse_quote": 5790.0,
 "shares": 500,
-"cost": 2800000.0,
-"tob_price": null,
-"tob_gap_pct": null,
-"quote_only": false
-}
-],
-"before_close": [
-{
-"code": "5992",
-"name": "中央発條",
-"single": false,
-"division": "プレミア",
-"unit": 100,
-"category": "A",
-"score": 80,
-"items": [
-{
-"time": "11:30",
-"date": "11/30",
-"title": "株主優待制度の導入に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261126587057.pdf",
-"tags": [
-{
-"cat": "A",
-"label": "優待新設・拡充",
-"score": 80,
-"reason": "株主優待の新設・拡充"
-}
-]
-}
-],
-"price": 3210.0,
-"price_note": "名証の最終気配",
-"nse_close": null,
-"nse_quote": 3210.0,
-"shares": 900,
-"cost": 2889000.0,
+"cost": 2895000.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": true
 },
 {
-"code": "7283",
-"name": "愛三工業",
-"single": false,
-"division": "プレミア",
-"unit": 100,
-"category": "INFO",
-"score": 10,
-"items": [
-{
-"time": "14:00",
-"date": "11/30",
-"title": "自己株式の消却完了に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588523.pdf",
-"tags": [
-{
-"cat": "INFO",
-"label": "自己株式の消却",
-"score": 10,
-"reason": "自社株の消却"
-}
-]
-}
-],
-"price": 2018.0,
-"price_note": "名証の最終気配",
-"nse_close": null,
-"nse_quote": 2018.0,
-"shares": 1400,
-"cost": 2825200.0,
-"tob_price": null,
-"tob_gap_pct": null,
-"quote_only": true
-},
-{
-"code": "7380",
-"name": "十六フィナンシャルグループ",
-"single": false,
-"division": "プレミア",
-"unit": 100,
-"category": "INFO",
-"score": 5,
-"items": [
-{
-"time": "14:00",
-"date": "11/30",
-"title": "自己株式の取得状況及び取得終了に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588685.pdf",
-"tags": [
-{
-"cat": "INFO",
-"label": "自社株買いの経過",
-"score": 5,
-"reason": "自社株買いの途中経過・結果"
-}
-]
-}
-],
-"price": 2088.0,
-"price_note": "名証の最終気配",
-"nse_close": null,
-"nse_quote": 2088.0,
-"shares": 1400,
-"cost": 2923200.0,
-"tob_price": null,
-"tob_gap_pct": null,
-"quote_only": true
-},
-{
-"code": "3086",
-"name": "Ｊ．フロント　リテイリング",
-"single": false,
-"division": "プレミア",
-"unit": 100,
-"category": "INFO",
-"score": 0,
-"items": [
-{
-"time": "10:30",
-"date": "11/30",
-"title": "株式会社大丸松坂屋百貨店のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588278.pdf",
-"tags": [
-{
-"cat": "INFO",
-"label": "その他",
-"score": 0,
-"reason": ""
-}
-]
-}
-],
-"price": 3264.0,
-"price_note": "名証の最終気配",
-"nse_close": null,
-"nse_quote": 3264.0,
-"shares": 900,
-"cost": 2937600.0,
-"tob_price": null,
-"tob_gap_pct": null,
-"quote_only": true
-},
-{
-"code": "2551",
-"name": "マルサンアイ",
+"code": "3066",
+"name": "ＪＢイレブン",
 "single": true,
 "division": "メイン",
-"unit": 100,
-"category": "INFO",
-"score": 0,
-"items": [
-{
-"time": "12:00",
-"date": "11/30",
-"title": "定款の一部変更に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588426.pdf",
-"tags": [
-{
-"cat": "INFO",
-"label": "その他",
-"score": 0,
-"reason": ""
-}
-]
-}
-],
-"price": 3500.0,
-"price_note": "名証の終値",
-"nse_close": 3500.0,
-"nse_quote": null,
-"shares": 800,
-"cost": 2800000.0,
-"tob_price": null,
-"tob_gap_pct": null,
-"quote_only": false
-},
-{
-"code": "3461",
-"name": "パルマ",
-"single": false,
-"division": "メイン",
-"unit": 100,
-"category": "INFO",
-"score": 0,
-"items": [
-{
-"time": "14:00",
-"date": "11/30",
-"title": "収益不動産（セルフストレージ施設）の取得に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588371.pdf",
-"tags": [
-{
-"cat": "INFO",
-"label": "その他",
-"score": 0,
-"reason": ""
-}
-]
-}
-],
-"price": 566.0,
-"price_note": "名証の最終気配",
-"nse_close": null,
-"nse_quote": 566.0,
-"shares": 5300,
-"cost": 2999800.0,
-"tob_price": null,
-"tob_gap_pct": null,
-"quote_only": true
-},
-{
-"code": "4206",
-"name": "アイカ工業",
-"single": false,
-"division": "プレミア",
-"unit": 100,
-"category": "INFO",
-"score": 0,
-"items": [
-{
-"time": "14:45",
-"date": "11/30",
-"title": "2027年3月期第2四半期(中間期) 決算説明会",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588616.pdf",
-"tags": [
-{
-"cat": "INFO",
-"label": "その他",
-"score": 0,
-"reason": ""
-}
-]
-}
-],
-"price": 4185.0,
-"price_note": "名証の最終気配",
-"nse_close": null,
-"nse_quote": 4185.0,
-"shares": 700,
-"cost": 2929500.0,
-"tob_price": null,
-"tob_gap_pct": null,
-"quote_only": true
-},
-{
-"code": "3808",
-"name": "オーケーウェブ",
-"single": true,
-"division": "ネクスト",
 "unit": 100,
 "category": "BAD",
-"score": -20,
+"score": -15,
 "items": [
 {
 "time": "15:00",
-"date": "11/30",
-"title": "abc株式会社との資本業務提携の解消に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588653.pdf",
+"date": "12/01",
+"title": "第三者割当による第７回新株予約権及び第８回新株予約権 （行使価額修正型新株予約権への転換権付）の月間行使状況に関するお知らせ",
+"pdf": "https://www.release.tdnet.info/inbs/140120261130589211.pdf",
 "tags": [
 {
 "cat": "BAD",
-"label": "提携解消",
-"score": -20,
-"reason": "提携の解消"
-}
-]
-},
-{
-"time": "15:00",
-"date": "11/30",
-"title": "第24回新株予約権の一部取得及び消却に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588656.pdf",
-"tags": [
-{
-"cat": "INFO",
-"label": "その他",
-"score": 0,
-"reason": ""
-}
-]
-},
-{
-"time": "15:00",
-"date": "11/30",
-"title": "資金使途の変更に関するお知らせ",
-"pdf": "https://www.release.tdnet.info/inbs/140120261130588660.pdf",
-"tags": [
-{
-"cat": "INFO",
-"label": "その他",
-"score": 0,
-"reason": ""
+"label": "新株予約権の行使",
+"score": -15,
+"reason": "新株予約権の行使・転換が進行中（株数が増える）"
 }
 ]
 }
 ],
-"price": 16.0,
+"price": 627.0,
 "price_note": "名証の終値",
-"nse_close": 16.0,
+"nse_close": 627.0,
 "nse_quote": null,
-"shares": 187500,
-"cost": 3000000.0,
+"shares": 4700,
+"cost": 2946900.0,
 "tob_price": null,
 "tob_gap_pct": null,
 "quote_only": false
@@ -726,7 +724,7 @@
 "label": "TOB対象"
 }
 ],
-"price": 1206.0,
+"price": 1238.0,
 "price_note": "名証",
 "tob_price": null,
 "gap_pct": null,

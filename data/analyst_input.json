@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T13:11:07.863149+09:00",
- "base_day": "2026-11-30",
- "deadline": "2026-12-01T07:59:00+09:00",
- "price_source": "名証 日報",
+ "generated_at": "2026-12-01T16:11:10.495073+09:00",
+ "base_day": "2026-12-01",
+ "deadline": "2026-12-02T07:59:00+09:00",
+ "price_source": "名証 相場表（速報）",
  "rules": {
   "prefer": "上がった割合より「大きく上がる可能性」を優先する：ストップ高張り付き＞TOB＞決算サプライズ・上方修正の小〜中型株＞そのほかの好材料",
   "unverified": "中身を確かめられなくても、タイトルと検証が強い好材料なら自信度「中」で買ってよい。悪材料が混ざる・PTSで売られているものは買わない",
@@ -15,104 +15,83 @@
  },
  "candidates": [
   {
-   "code": "7723",
-   "name": "愛知時計電機",
+   "code": "7380",
+   "name": "十六フィナンシャルグループ",
    "category": "A",
-   "score": 53,
+   "score": 63,
    "single": false,
-   "price": 2667.0,
+   "price": 2062.5,
    "price_note": "名証の最終気配",
    "quote_only": true,
    "unit": 100,
-   "shares_for_budget": 1100,
+   "shares_for_budget": 1400,
    "tob_price": null,
    "tob_gap_pct": null,
    "model_prob": null,
    "items": [
     {
-     "time": "11/30 17:00",
-     "title": "自己株式の取得および自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ",
-     "pdf": "https://www.release.tdnet.info/inbs/140120261130588990.pdf",
+     "time": "12/01 15:30",
+     "title": "業績予想の修正及び配当予想の修正（増配）に関するお知らせ",
+     "pdf": "https://www.release.tdnet.info/inbs/140120261201589455.pdf",
      "labels": [
+      {
+       "cat": "CHECK",
+       "label": "業績予想の修正",
+       "backtest_next_day": {
+        "up": 49.08,
+        "mean": 0.97,
+        "median": 0.0,
+        "p10": -7.8,
+        "n": 3421
+       }
+      },
       {
        "cat": "A",
-       "label": "自社株買い",
+       "label": "増配",
        "backtest_next_day": {
-        "up": 65.99,
-        "mean": 2.31,
-        "median": 1.35,
-        "p10": -4.32,
-        "n": 1729
+        "up": 65.13,
+        "mean": 3.06,
+        "median": 2.1,
+        "p10": -5.76,
+        "n": 1365
        }
-      }
-     ]
-    },
-    {
-     "time": "12/01 10:30",
-     "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および自己株式の取得終了に関するお知らせ",
-     "pdf": "https://www.release.tdnet.info/inbs/140120261201589304.pdf",
-     "labels": [
-      {
-       "cat": "INFO",
-       "label": "自社株買いの経過",
-       "backtest_next_day": null
       }
      ]
     }
    ],
    "ir_check": {
-    "status": "not_found",
-    "ir_page": "https://www.aichitokei.co.jp/",
-    "recent": [
-     {
-      "text": "メッセナゴヤ2026 ご来場御礼",
-      "url": "https://www.aichitokei.co.jp/news/20261120/32533/",
-      "date": "2026-11-20"
-     },
-     {
-      "text": "野迫川村・愛知時計電機・ゼロスペック 「灯油・LPガス残量IoT一体管理実証事業」に関する覚書を締結",
-      "url": "https://www.aichitokei.co.jp/news/20261116/32524/",
-      "date": "2026-11-16"
-     },
-     {
-      "text": "当社ホームページ（日本語版）再開のお知らせ",
-      "url": "https://www.aichitokei.co.jp/news/20261110/32519/",
-      "date": "2026-11-10"
-     },
-     {
-      "text": "2026長崎水道展 ご来場御礼",
-      "url": "https://www.aichitokei.co.jp/news/20261030/32441/",
-      "date": "2026-10-30"
-     },
-     {
-      "text": "名証IRエキスポ2026 に出展いたします",
-      "url": "https://www.aichitokei.co.jp/news/20261021/32487/",
-      "date": "2026-10-21"
-     }
-    ],
-    "checked": "2026-12-01T04:11",
-    "for_title": "自己株式の取得および自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ"
+    "status": "found",
+    "ir_page": "https://www.16fg.co.jp/",
+    "url": "https://www.16fg.co.jp/release/files/20261201.pdf",
+    "matched_title": "業績予想の修正及び配当予想の修正（増配）に関するお知らせ (224.3 KB)",
+    "similarity": 0.9,
+    "date": "2026-12-01",
+    "excerpt": "(cid:21)(cid:19)(cid:21)(cid:25)(cid:5562)(cid:20)(cid:21)(cid:7030)(cid:15919)(cid:6821)(cid:3)\n(cid:3995)(cid:3) (cid:3113)(cid:3)\n(cid:3085)(cid:9835)(cid:4001)(cid:3) (cid:7220)(cid:5671)(cid:3085)(cid:9835)(cid:3857)(cid:3511)(cid:2247)(cid:2197)(cid:2236)(cid:2277)(cid:2217)(cid:2261)(cid:2269)(cid:2210)(cid:2269)(cid:2286)(cid:2249)(cid:3)\n(cid:3046)(cid:12210)(cid:3958)(cid:10622)(cid:5754)(cid:9835)(cid:14039)(cid:3)\n(cid:3046)(cid:12210)(cid:10885)(cid:4001)(cid:3) (cid:7909)(cid:3) (cid:9187)(cid:3) (cid:9508)(cid:3) (cid:7582)(cid:3)\n(cid:2210)(cid:2269)(cid:2286)(cid:2249)(cid:15937)(cid:15939)(cid:15949)(cid:3)\n(cid:15910)(cid:2213)(cid:2286)(cid:2235)(cid:9234)(cid:3989)(cid:3) (cid:26)(cid:22)(cid:27)(cid:19)(cid:3) (cid:7102)(cid:12489)(cid:2249)(cid:2267)(cid:2198)(cid:2258)(cid:2285)(cid:4001)(cid:12489)(cid:2249)(cid:2270)(cid:2257)(cid:2196)(cid:15911)(cid:3)\n(cid:3958)(cid:10622)(cid:5754)(cid:4595)(cid:12188)(cid:5754)(cid:4136)(cid:2210)(cid:2269)(cid:2286)(cid:2249)(cid:3067)(cid:9196)(cid:13450)(cid:14039)(cid:3)\n(cid:4197)(cid:3996)(cid:2127)(cid:3483)(cid:3) (cid:7944)(cid:3) (cid:7055)(cid:3) (cid:3) (cid:3) (cid:9508)(cid:3)\n(cid:2210)(cid:2269)(cid:2286)(cid:2249)(cid:15937)(cid:15940)(cid:15949)(cid:3)\n(cid:3) (cid:14273)(cid:12528)(cid:9234)(cid:3989)(cid:3) (cid:3) (cid:11)(cid:19)(cid:24)(cid:27)(cid:12)(cid:21)(cid:19)(cid:26)(cid:15915)(cid:19)(cid:19)(cid:20)(cid:25)(cid:3)\n(cid:7447)(cid:10684)(cid:2979)(cid:6015)(cid:2146)(cid:3231)(cid:7751)(cid:3948)(cid:2151)(cid:13508)(cid:5724)(cid:2979)(cid:6015)(cid:2146)(cid:3231)(cid:7751)(cid:15910)(cid:4689)(cid:13508)(cid:15911)(cid:2143)(cid:14069)(cid:2125)(cid:2175)(cid:2110)(cid:9649)(cid:2173)(cid:2127)(cid:3)\n(cid:3)\n(cid:7025)(cid:13254)(cid:2146)(cid:7447)(cid:10684)(cid:3767)(cid:4005)(cid:2182)(cid:12995)(cid:2162)(cid:2108)(cid:2058)(cid:21)(cid:19)(cid:21)(cid:25) (cid:5562)(cid:15925)(cid:7030)(cid:21)(cid:21) (cid:6821)(cid:2143)(cid:3510)(cid:12210)(cid:2123)(cid:2131)(cid:21)(cid:19)(cid:21)(cid:26) (cid:5562)(cid:15921)(cid:7030)(cid:7047)(cid:2146)(cid:13315)(cid:10518)(cid:7447)(cid:10684)(cid:2979)(cid:6015)(cid:3948)(cid:2151)(cid:13508)(cid:5724)(cid:2979)(cid:6015)(cid:2143)(cid:3)(cid:3)\n(cid:2136)(cid:2113)(cid:2162)(cid:2123)(cid:2138)(cid:2058)(cid:2903)(cid:12464)(cid:2146)(cid:2140)(cid:2110)(cid:2174)(cid:3231)(cid:7751)(cid:2104)(cid:2131)(cid:2123)(cid:2162)(cid:2123)(cid:2131)(cid:2146)(cid:2139)(cid:2058)(cid:2110)(cid:9649)(cid:2173)(cid:2127)(cid:2123)(cid:2162)(cid:2125)(cid:2059)(cid:3)\n(cid:12464)(cid:3)\n(cid:15919)(cid:15916)(cid:21)(cid:19)(cid:21)(cid:26)(cid:5562)(cid:15921)(cid:7030)(cid:7047)(cid:13307)(cid:7047)(cid:13315)(cid:10518)(cid:7447)(cid:10684)(cid:2979)(cid:6015)(cid:2146)(cid:3231)(cid:7751)(cid:15910)(cid:21)(cid:19)(cid:21)(cid:25)(cid:5562)(cid:15922)(cid:7030)(cid:15919)(cid:6821)(cid:15996)(cid:21)(cid:19)(cid:21)(cid:26)(cid:5562)(cid:15921)(cid:7030)(cid:22)(cid:20)(cid:6821)(cid:15911)(cid:3)\n(cid:15910)(cid:3874)(cid:3113)(cid:15928)(cid:9426)(cid:2899)(cid:3527)(cid:15911)(cid:3)\n(cid:12406)(cid:3085)(cid:9835)(cid:7220)(cid:2938)(cid:2143)(cid:5520)(cid:5267)(cid:2125)(cid:2175)(cid:3) (cid:15919)(cid:7220)(cid:5724)(cid:2131)(cid:2174)(cid:3)\n(cid:3) (cid:10514)(cid:5526)(cid:3644)(cid:9480)(cid:3)\n(cid:5724)(cid:7047)(cid:10471)(cid:3644)(cid:9480)(cid:3) (cid:5724)(cid:7047)(cid:10471)(cid:3644)(cid:9480)(cid:3)\n(cid:3667)(cid:4423)(cid:9422)(cid:12210)(cid:2979)(cid:6015)(cid:1591",
+    "kind": "pdf",
+    "doc_date": "",
+    "checked": "2026-12-01T07:11",
+    "for_title": "業績予想の修正及び配当予想の修正（増配）に関するお知らせ"
    }
   },
   {
-   "code": "6111",
-   "name": "旭精機工業",
+   "code": "2207",
+   "name": "ｍｅｉｔｏ",
    "category": "A",
    "score": 45,
-   "single": true,
-   "price": 1949.0,
-   "price_note": "名証の終値",
-   "quote_only": false,
+   "single": false,
+   "price": 3730.0,
+   "price_note": "名証の最終気配",
+   "quote_only": true,
    "unit": 100,
-   "shares_for_budget": 1500,
+   "shares_for_budget": 800,
    "tob_price": null,
    "tob_gap_pct": null,
    "model_prob": null,
    "items": [
     {
-     "time": "11/30 16:30",
-     "title": "特別利益（投資有価証券売却益）の計上及び業績予想の修正に関するお知らせ",
-     "pdf": "https://www.release.tdnet.info/inbs/140120261126586863.pdf",
+     "time": "12/01 16:00",
+     "title": "特別利益の計上および業績予想の修正に関するお知らせ",
+     "pdf": "https://www.release.tdnet.info/inbs/140120261201589867.pdf",
      "labels": [
       {
        "cat": "CHECK",
@@ -140,129 +119,21 @@
     }
    ],
    "ir_check": {
-    "status": "unreachable",
-    "ir_page": "https://www.asahiseiki-mfg.co.jp/",
-    "checked": "2026-12-01T04:11",
-    "for_title": "特別利益（投資有価証券売却益）の計上及び業績予想の修正に関するお知らせ"
-   }
-  },
-  {
-   "code": "7630",
-   "name": "壱番屋",
-   "category": "S",
-   "score": 15,
-   "single": false,
-   "price": 1206.0,
-   "price_note": "名証の最終気配",
-   "quote_only": true,
-   "unit": 100,
-   "shares_for_budget": 2400,
-   "tob_price": null,
-   "tob_gap_pct": null,
-   "model_prob": null,
-   "items": [
-    {
-     "time": "11/30 19:15",
-     "title": "KJ011株式会社による当社株券に対する公開買付けの開始予定に関する賛同の意見表明及び応募推奨のお知らせ",
-     "pdf": "https://www.release.tdnet.info/inbs/140120261130589177.pdf",
-     "labels": [
-      {
-       "cat": "S",
-       "label": "TOB対象（意見表明）",
-       "backtest_next_day": {
-        "up": 83.33,
-        "mean": 12.77,
-        "median": 16.3,
-        "p10": -4.18,
-        "n": 42
-       }
-      }
-     ]
-    },
-    {
-     "time": "11/30 19:15",
-     "title": "2027年２月期の期末配当予想の修正（無配）及び株主優待制度の廃止に関するお知らせ",
-     "pdf": "https://www.release.tdnet.info/inbs/140120261130589178.pdf",
-     "labels": [
-      {
-       "cat": "BAD",
-       "label": "減配・無配",
-       "backtest_next_day": {
-        "up": 30.07,
-        "mean": 0.17,
-        "median": -0.84,
-        "p10": -10.49,
-        "n": 143
-       }
-      },
-      {
-       "cat": "BAD",
-       "label": "優待廃止",
-       "backtest_next_day": {
-        "up": 46.94,
-        "mean": -1.48,
-        "median": -1.63,
-        "p10": -25.27,
-        "n": 49
-       }
-      }
-     ]
-    },
-    {
-     "time": "11/30 19:15",
-     "title": "KJ011株式会社による株式会社壱番屋（証券コード：7630）に対する 公開買付けの開始予定に関するお知らせ",
-     "pdf": "https://www.release.tdnet.info/inbs/140120261130589179.pdf",
-     "labels": [
-      {
-       "cat": "S",
-       "label": "TOB対象",
-       "backtest_next_day": {
-        "up": 64.37,
-        "mean": 4.87,
-        "median": 2.03,
-        "p10": -6.78,
-        "n": 87
-       }
-      }
-     ]
-    }
-   ],
-   "ir_check": {
-    "status": "not_found",
-    "ir_page": "https://www.ichibanya.co.jp/",
-    "recent": [
-     {
-      "text": "2026年12月01日 商品情報 今回のネコイチグッズはおすわりチャームだニャッ！ 「NeCo壱セット第6弾」を12月1",
-      "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/3a18d3812b578f53a7626bc44293d5ac6966d7fe.pdf",
-      "date": "2026-12-01"
-     },
-     {
-      "text": "2026年11月27日 商品情報 冬野菜が楽しめるカレーが、今年も登場！ ココイチ、「かぼちゃと冬野菜スープカレー」「か",
-      "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/29c20812673cf48e9f150f7b8fa36886ff307b3d.pdf",
-      "date": "2026-11-27"
-     },
-     {
-      "text": "2026年11月26日 商品情報 ココイチに熱々の焼きカレーが新登場！「えびとあさりのシーフード焼きカレー」「たっぷりチ",
-      "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/b15728aa2655166ec1f56dc16045393955f95a29.pdf",
-      "date": "2026-11-26"
-     },
-     {
-      "text": "2026年11月24日 商品情報 くちどけ小路サクまろとココイチが初コラボ！ 「くちどけ小路サクまろ CoCo壱番屋監修",
-      "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/7ad10d8ed4ddc93c06d99d24ba17ceac5c8ada9c.pdf",
-      "date": "2026-11-24"
-     },
-     {
-      "text": "2026年11月20日 商品情報 今年はプレミアム福袋が新登場！「ココイチ福袋2027」を12月25日より店頭にて数量限",
-      "url": "https://www.ichibanya.co.jp/comp/whatsnew/docs/9c489736c2a872bdc370b9455be85a0e81d83f0e.pdf",
-      "date": "2026-11-20"
-     }
-    ],
-    "checked": "2026-12-01T04:11",
-    "for_title": "KJ011株式会社による当社株券に対する公開買付けの開始予定に関する賛同の意見表明及び応募推奨のお知らせ"
+    "status": "found",
+    "ir_page": "https://www.meito-abc.co.jp/ir/",
+    "url": "https://www.meito-abc.co.jp/content/wp-content/uploads/ir/7167/20261201_release2.pdf",
+    "matched_title": "特別利益の計上および業績予想の修正に関するお知らせ",
+    "similarity": 1.15,
+    "date": "2026-12-01",
+    "excerpt": "2026年12月１日\n各 位\nmeito\n会 社 名 株式会社\n代表者名 代表取締役社長 三矢 益夫\n（コード番号2207 東証プライム・名証プレミア）\n問 合 せ 先 経理部長 栗本 正直\n（ＴＥＬ.052－521－7113）\n特別利益の計上および業績予想の修正に関するお知らせ\n当社が保有する投資有価証券の一部を売却したことにより、投資有価証券売却益として特別利益を計上する\nことになりましたので、お知らせいたします。また、2026 年８月 10 日に公表しました 2027 年３月期の通期\n連結業績予想を下記の通り修正いたしましたので、併せてお知らせいたします。\n記\n１. 特別利益の計上について\n保有する投資有価証券の一部を売却したことにより、投資有価証券売却益が発生いたしました。2027年３\n月期第３四半期連結会計期間に特別利益として計上いたします。\n（１）投資有価証券売却の理由\n2026年11月11日付の「保有株式の縮減方針に関するお知らせ」「資本コストや株価を意識した経営\nの実現に向けた対応について」で公表しましたとおり、さらなる資本効率の向上および資産の有効活\n用の観点から、保有株式の縮減に向けた取り組みを強化しているため。\n（２）投資有価証券売却益の内容\n① 売却資産の種類 当社保有の上場有価証券 １銘柄\n② 売却年月日 2026年12月１日\n③ 投資有価証券売却益 5,029百万円\n２．業績予想の修正について\n（１）2027年３月期 通期連結業績予想数値の修正（2026年４月１日～2027年３月31日）\n親会社株主に\n１ 株 当 た り\n売 上 高 営 業 利 益 経 常 利 益 帰属する\n当 期 純 利 益\n当 期 純 利 益\n百万円 百万円 百万円 百万円 円 銭\n前回発表予想（Ａ）\n30,500 1,800 5,000 4,600 141.08\n今回修正予想（Ｂ） 30,500 1,800 5,000 8,000 245.36\n増 減 額（Ｂ－Ａ） 0 0 0 3,400 －\n増 減 率（ ％ ） 0.0 0.0 0.0 73.9 －\n（ご参考）前期実績\n29,106 1,230 2,913 3,067 91.60\n（2026 年３月期）\n※当社は、2027年1月1日を効力発生日として、普通株式1株につき２株の割合で株式分割を行う予定です。前連結会計年度の期首に当\n該株式分割が行われたと仮定して「１株当たり当期純利益」を算出しております。\n（２）修正の理由\n親会社株主に帰属する当期純利益につきましては、上記の通り、特別利益に投資有価証券売却益を計上\nすることなどにより、前回予想を大幅に上回る見込みであります。\n（注）上記予想は、現時点において入手可能な情報に基づいて算出しておりますが、今後の様々な要因により上記予想値とは異なる結果と\nなることがあることをご承知おきください。\n以 上",
+    "kind": "pdf",
+    "doc_date": "2026-12-01",
+    "checked": "2026-12-01T07:11",
+    "for_title": "特別利益の計上および業績予想の修正に関するお知らせ"
    }
   }
  ],
- "other_after_close_count": 7,
+ "other_after_close_count": 11,
  "earnings_only": [],
  "stop_limits": [],
  "tob_tracker": [
@@ -270,7 +141,7 @@
    "code": "7630",
    "name": "壱番屋",
    "status": "進行中",
-   "price": 1206.0,
+   "price": 1238.0,
    "tob_price": null,
    "gap_pct": null
   },
@@ -342,7 +213,7 @@
    "single": false,
    "offer_price": null,
    "first_day_price": 727.0,
-   "price_now": 704.0
+   "price_now": 708.0
   },
   {
    "code": "655A",
@@ -362,7 +233,7 @@
    "single": false,
    "offer_price": null,
    "first_day_price": 2078.0,
-   "price_now": 1815.0
+   "price_now": 1811.0
   }
  ],
  "strategy": {
